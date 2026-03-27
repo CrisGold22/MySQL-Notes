@@ -1,0 +1,17 @@
+-- LA FUNCION CAST SE USA PARA CONVERTIR UN VALOR DE UN TIPO DE DATO A OTRO
+-- SINTAXIS BASICA
+-- --> CAST(expresion AS tipo_de_dato)
+
+-- EJEMPLO
+SELECT CAST('123' AS UNSIGNED);
+SELECT CAST('2025-03-27' AS DATE);
+SELECT CAST('10.567' AS DECIMAL(5,2));
+SELECT nombre, CAST(edad AS CHAR) AS edad_texto FROM usuarios;
+
+
+--TIPO DE DATOS COMUNES PARA CAST:
+-- CHAR → texto
+-- SIGNED / UNSIGNED → enteros
+-- DECIMAL(M,D) → números con decimales
+-- DATE, DATETIME, TIME → fechas y horas
+-- BINARY → datos binarios
